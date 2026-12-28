@@ -60,17 +60,47 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hussainmirza007&theme=github_dark" alt="GitHub contribution summary" />
 </p>
  
-## Let's Collaborate
- 
-I'm open to working on machine learning, computer vision, LLM applications and data-centric AI. **Languages:** Urdu (native), English (C1).
- 
-| | |
-|---|---|
-| **LinkedIn** | [linkedin.com/in/hussainmirza007](https://www.linkedin.com/in/hussainmirza007) |
-| **Website** | [hussain-portfolio-murex.vercel.app](https://hussain-portfolio-murex.vercel.app) |
-| **Phone** | +92 345 5603045 |
-| **Email** | [mirzamuhammadhussain786@gmail.com](mailto:mirzamuhammadhussain786@gmail.com) |
-| **Location** | Faisalabad, Pakistan |
- 
-<img src="./assets/divider.svg" width="100%" alt="" />
- 
+<h2 align="center">🤝 Let's Connect & Build Something</h2>
+
+<p align="center">
+  I'm always open to collaborating on AI, Machine Learning,
+  Computer Vision, LLM applications, and Data-Centric AI.
+  <br/>
+  Have an interesting idea? Let's make it happen.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/hussainmirza007">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:mirzamuhammadhussain786@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://hussain-portfolio-murex.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-0F766E?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=500&lines=Turning+Ideas+Into+Intelligent+Systems;Building+AI+That+Solves+Real+Problems;Always+Learning.+Always+Building." alt="Animated tagline" />
+</p>
+
+---
+
+<p align="center">
+  <b>📍 Faisalabad, Pakistan</b>
+</p>
+
+<p align="center">
+  <a href="tel:+923455603045">
+    📞 +92 345 5603045
+  </a>
+  &nbsp; | &nbsp;
+  <a href="mailto:mirzamuhammadhussain786@gmail.com">
+    ✉️ mirzamuhammadhussain786@gmail.com
+  </a>
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
